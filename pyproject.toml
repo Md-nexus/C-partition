@@ -1,0 +1,8 @@
+[project]
+name = "c-partition"
+version = "0.1.0"
+description = "C-Partition storage engine (Stage 1 prototype)"
+requires-python = ">=3.10"
+
+# Tests use the standard library only:
+#   python3 -m unittest discover -s tests -v
